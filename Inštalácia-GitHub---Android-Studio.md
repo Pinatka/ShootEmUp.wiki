@@ -2,7 +2,7 @@
 2. Pošleme meno pod akým sme sa registrovali MS
 3. Dáme sťahovať nasledujúce súbory
 
- [android studio](http://developer.android.com/sdk/index.html)
+ [Android Studio](http://developer.android.com/sdk/index.html)
 
  [GitHub for Windows](https://windows.github.com/)
 
