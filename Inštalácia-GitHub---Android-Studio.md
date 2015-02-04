@@ -1,6 +1,7 @@
 1. Registrujeme sa na stránke github.com
 2. Pošleme meno pod akým sme sa registrovali MS
-3. Díme sťahovať nasledujúce súbory
+3. Dáme sťahovať nasledujúce súbory
+
  [android studio](http://developer.android.com/sdk/index.html)
 
  [GitHub for Windows](https://windows.github.com/)
