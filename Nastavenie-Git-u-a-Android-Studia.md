@@ -10,6 +10,9 @@
 1. Check out project form Version Control => GitHub
 1. Vcs Repository URL = https://github.com/3MGames/ShootEmUp.git
 1. Parent directory si zvolíme zložku z kroku 1
+1. Open an existing Android Project
+1. Vybereme zložku z kroku 1¨a otvoríme požadovaný projekt
+1. V Android Studiu - VCS => 
 
 ---
 1. Spustíme GitHub(aplikáciu)
