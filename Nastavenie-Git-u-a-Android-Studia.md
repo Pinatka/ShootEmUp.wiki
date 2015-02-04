@@ -12,7 +12,8 @@
 1. Parent directory si zvolíme zložku z kroku 1
 1. Open an existing Android Project
 1. Vybereme zložku z kroku 1¨a otvoríme požadovaný projekt
-1. V Android Studiu - VCS => 
+1. V Android Studiu - VCS -> Enable version Control Integration -> Git
+1. VCS -> Commit changes -> Commit & Push
 
 ---
 1. Spustíme GitHub(aplikáciu)
