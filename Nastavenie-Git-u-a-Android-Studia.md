@@ -1,4 +1,17 @@
 1. Na disku si vytvoríme zložku kde chceme mať namapovaný repozitár z GitHubu
+---
+1. Spustíme Android Studio
+1. Configure => Settings => Version Control => GitHub
+1. Vyplníme prihlasovacie údaje a stlačíme Test
+1. Ak prešlo všetko v poriadku tak sa prepneme do Configure => Settings => Version Control => Git
+1. Ak je vyplnená path tak stlačíme len test. Ak nie tak vypníme lokáciu tam kde sme si nainštalovali Git for Windows "C:\Program Files (x86)\Git\cmd\git.exe" a skúsime test.
+1. Nastavíme si heslo
+1. Šípka späť
+1. Check out project form Version Control => GitHub
+1. Vcs Repository URL = https://github.com/3MGames/ShootEmUp.git
+1. Parent directory si zvolíme zložku z kroku 1
+
+---
 1. Spustíme GitHub(aplikáciu)
 1. Prihlásime sa
 1. Dáme continue a pri výbere repozitára dáme Skip
