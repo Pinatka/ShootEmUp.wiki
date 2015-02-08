@@ -1,5 +1,4 @@
 ## GitHub + Android Studio
-
 1. Na disku si vytvoríme zložku kde chceme mať namapovaný repozitár z GitHubu
 1. Spustíme Android Studio
 1. Configure => Settings => Version Control => GitHub
@@ -29,7 +28,7 @@
 1. Potvrdíme.
 
 ---
----TROUBLESHOOTING---
+## TROUBLESHOOTING
 
 Píše niečo s JDK a system variables a pod
 -Ovládacie panely, systém, rozšírené systémové nastavenia, premenné prostredia, pridáme požadované systémové premenné napr. - JAVA_HOME = C:\Program Files\Java\jdk1.8.0_31 , PATH += C:\Program Files\Java\jdk1.8.0_31\bin
