@@ -1,4 +1,4 @@
----GitHub + Android Studio---
+## GitHub + Android Studio
 
 1. Na disku si vytvoríme zložku kde chceme mať namapovaný repozitár z GitHubu
 1. Spustíme Android Studio
@@ -17,7 +17,7 @@
 1. VCS -> Commit changes -> Commit & Push
 
 ---
-GitHub Only
+## GitHub Only
 1. Vytvoríme si zložku kde chceme mať namapovaný GitHub
 1. Spustíme GitHub(aplikáciu)
 1. Prihlásime sa
