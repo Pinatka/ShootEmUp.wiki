@@ -28,6 +28,6 @@ GitHub Only
 1. Potvrdíme.
 
 ---
-TROUBLESHOOTING
+---TROUBLESHOOTING---
 Píše niečo s JDK a system variables a pod
 -Ovládacie panely, systém, rozšírené systémové nastavenia, premenné prostredia, pridáme požadované systémové premenné napr. - JAVA_HOME = C:\Program Files\Java\jdk1.8.0_31 , PATH += C:\Program Files\Java\jdk1.8.0_31\bin
