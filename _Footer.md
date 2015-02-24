@@ -1,1 +1,1 @@
-3M Games
+[Wiki Home](https://github.com/3MGames/ShootEmUp/wiki)
